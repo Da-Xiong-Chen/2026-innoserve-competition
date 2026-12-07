@@ -1,0 +1,14 @@
+{
+  "name": "innoserve-competition",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "devDependencies": {
+    "jsdom": "26.1.0",
+    "prettier": "3.6.2",
+    "sharp": "0.35.5"
+  },
+  "scripts": {
+    "test:media": "node tests/media-smoke.cjs",
+    "check:media": "node --check media/film/scene.mjs"
+  }
+}
